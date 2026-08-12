@@ -8,5 +8,5 @@ jobs:
   build:
     uses: geode-sdk/build-geode-mod/.github/workflows/build.yml@main
     with:
-      config: |
-        - target: Android64
+      config: '[{"target": "Android64"}]'
+
